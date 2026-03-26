@@ -1,0 +1,476 @@
+Uri: https://checkout.stripe.com/v3/checkout/button.css
+File Name: C:\Downloaded Web Sites\novatium.com.es\v3\checkout\button-1.css
+Content Type: text/css
+
+Uri: https://dev.visualwebsiteoptimizer.com/
+File Name: C:\Downloaded Web Sites\novatium.com.es\index.htm
+Content Type: application/javascript
+
+Uri: https://fonts.googleapis.com/css?family=Plus+Jakarta+Sans:100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic|Manrope:100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&display=auto&ver=6.8.2
+File Name: C:\Downloaded Web Sites\novatium.com.es\css-3
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/css?family=Plus+Jakarta+Sans:400%2C|Manrope:400%2C600%2C800&display=fallback&ver=4.8.11
+File Name: C:\Downloaded Web Sites\novatium.com.es\css-2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4aE9_C-bw.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\manrope\v20\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4aE9_C-bw.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4jE9_C-bw.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\manrope\v20\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4jE9_C-bw.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59E9_C-bw.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\manrope\v20\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59E9_C-bw.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59FN_C-bw.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\manrope\v20\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59FN_C-bw.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk6jFN_C-bw.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\manrope\v20\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk6jFN_C-bw.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk79FN_C-bw.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\manrope\v20\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk79FN_C-bw.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk7PFN_C-bw.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\manrope\v20\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk7PFN_C-bw.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_9079TR_Q.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\plusjakartasans\v12\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_9079TR_Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_d0n9TR_Q.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\plusjakartasans\v12\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_d0n9TR_Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_KU79TR_Q.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\plusjakartasans\v12\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_KU79TR_Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_KUn9TR_Q.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\plusjakartasans\v12\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_KUn9TR_Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_m079TR_Q.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\plusjakartasans\v12\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_m079TR_Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU79TR_Q.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\plusjakartasans\v12\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU79TR_Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_Tkn9TR_Q.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\plusjakartasans\v12\LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_Tkn9TR_Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ0lCS_XOKk.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\plusjakartasans\v12\LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ0lCS_XOKk.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ0XCS_XOKk.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\plusjakartasans\v12\LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ0XCS_XOKk.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ17CS_XOKk.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\plusjakartasans\v12\LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ17CS_XOKk.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ2lCS_XOKk.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\plusjakartasans\v12\LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ2lCS_XOKk.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ2lDi_XOKk.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\plusjakartasans\v12\LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ2lDi_XOKk.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ37Di_XOKk.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\plusjakartasans\v12\LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ37Di_XOKk.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ3CDi_XOKk.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\s\plusjakartasans\v12\LDIZaomQNQcsA88c7O9yZ4KMCoOg4KozySKCdSNG9OcqYQ3CDi_XOKk.ttf
+Content Type: font/ttf
+
+Uri: https://js-eu1.hs-scripts.com/26806608.js?integration=WordPress&ver=11.3.16
+File Name: C:\Downloaded Web Sites\novatium.com.es\26806608-1.js
+Content Type: application/javascript
+
+Uri: https://js-eu1.hsforms.net/forms/embed/v2.js
+File Name: C:\Downloaded Web Sites\novatium.com.es\forms\embed\v2-1.js
+Content Type: application/javascript
+
+Uri: https://js.stripe.com/v3/
+File Name: C:\Downloaded Web Sites\novatium.com.es\v3\index-1.htm
+Content Type: text/javascript
+
+Uri: https://novatium.com.es/comments/feed/
+File Name: C:\Downloaded Web Sites\novatium.com.es\comments\feed\index-1.htm
+Content Type: application/rss+xml
+
+Uri: https://novatium.com.es/feed/
+File Name: C:\Downloaded Web Sites\novatium.com.es\feed\index-1.htm
+Content Type: application/rss+xml
+
+Uri: https://novatium.com.es/llamada/
+File Name: C:\Downloaded Web Sites\novatium.com.es\llamada\index-1.htm
+Content Type: text/html
+
+Uri: https://novatium.com.es/wp-content/plugins/3r-elementor-timeline-widget/assets/css/style.css?ver=6.8.2
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\3r-elementor-timeline-widget\assets\css\style-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/astra-addon/assets/js/minified/purify.min.js?ver=4.10.0
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\astra-addon\assets\js\minified\purify.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-content/plugins/complianz-gdpr-premium/assets/css/cookieblocker.min.css?ver=1744832124
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\complianz-gdpr-premium\assets\css\cookieblocker.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/complianz-gdpr-premium/cookiebanner/js/complianz.min.js?ver=1744832123
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\complianz-gdpr-premium\cookiebanner\js\complianz.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor-pro/assets/css/widget-blockquote.min.css?ver=3.25.0
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor-pro\assets\css\widget-blockquote.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor-pro/assets/css/widget-mega-menu.min.css?ver=3.26.2
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor-pro\assets\css\widget-mega-menu.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=3.26.0
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor-pro\assets\css\widget-nav-menu.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=3.25.0
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor-pro\assets\js\elements-handlers.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=3.25.0
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor-pro\assets\js\frontend.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.25.0
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor-pro\assets\js\webpack-pro.runtime.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=3.25.6
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\css\conditionals\e-swiper.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=3.25.6
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\css\widget-heading.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=3.24.3
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\css\widget-icon-list.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/css/widget-image-carousel.min.css?ver=3.25.6
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\css\widget-image-carousel.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=3.25.6
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\css\widget-image.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.24.0
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\css\widget-social-icons.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/css/widget-text-editor.min.css?ver=3.25.6
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\css\widget-text-editor.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.25.6
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\js\frontend-modules.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.25.6
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\js\frontend.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.25.6
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\js\webpack.runtime.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.34.0
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\lib\eicons\css\elementor-icons.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=3.25.6
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\lib\font-awesome\css\all.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css?ver=5.15.3
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\lib\font-awesome\css\brands-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/lib/font-awesome/css/font-awesome.min.css?ver=4.7.0
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\lib\font-awesome\css\font-awesome.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.css?ver=5.15.3
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\lib\font-awesome\css\fontawesome-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.css?ver=5.15.3
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\lib\font-awesome\css\solid-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=3.25.6
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\lib\font-awesome\css\v4-shims.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=3.25.6
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\lib\font-awesome\js\v4-shims.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\elementor\assets\lib\swiper\v8\css\swiper.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/header-footer-elementor/assets/css/header-footer-elementor.css?ver=2.4.7
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\header-footer-elementor\assets\css\header-footer-elementor-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/header-footer-elementor/inc/widgets-css/frontend.css?ver=2.4.7
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\header-footer-elementor\inc\widgets-css\frontend-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/idenfy/css/style.css?ver=1.0.5
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\idenfy\css\style-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/idenfy/js/script.js?ver=1.0.5
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\idenfy\js\script-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-content/plugins/jet-tabs/assets/css/jet-tabs-frontend.css?ver=2.1.21
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\jet-tabs\assets\css\jet-tabs-frontend-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/jet-tabs/assets/js/jet-tabs-frontend.min.js?ver=2.1.21
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\jet-tabs\assets\js\jet-tabs-frontend.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-content/plugins/ultimate-elementor/assets/min-css/uael-frontend.min.css?ver=1.39.3
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\ultimate-elementor\assets\min-css\uael-frontend.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/wp-simple-pay-pro-3/includes/core/assets/css/simpay-public.min.css?ver=4.13.1
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\wp-simple-pay-pro-3\includes\core\assets\css\simpay-public.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/wp-simple-pay-pro-3/includes/core/assets/js/vendor/accounting.min.js?ver=4.13.1
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\wp-simple-pay-pro-3\includes\core\assets\js\vendor\accounting.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-content/plugins/wp-simple-pay-pro-3/includes/pro/assets/css/simpay-public-pro.min.css?ver=4.13.1
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\wp-simple-pay-pro-3\includes\pro\assets\css\simpay-public-pro.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/plugins/wp-simple-pay-pro-3/includes/pro/assets/js/dist/simpay-public-pro-upe.js?ver=4.13.1
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\plugins\wp-simple-pay-pro-3\includes\pro\assets\js\dist\simpay-public-pro-upe-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-content/themes/astra/assets/css/minified/frontend.min.css?ver=4.8.11
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\themes\astra\assets\css\minified\frontend.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/themes/astra/assets/fonts/astra.svg
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\themes\astra\assets\fonts\astra-1.svg
+Content Type: image/svg+xml
+
+Uri: https://novatium.com.es/wp-content/themes/astra/assets/fonts/astra.ttf
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\themes\astra\assets\fonts\astra-1.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://novatium.com.es/wp-content/themes/astra/assets/fonts/astra.woff
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\themes\astra\assets\fonts\astra-1.woff
+Content Type: font/woff
+
+Uri: https://novatium.com.es/wp-content/themes/astra/assets/js/minified/frontend.min.js?ver=4.8.11
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\themes\astra\assets\js\minified\frontend.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-content/uploads/2022/11/Logo-prophero-Blanco-02-1.svg
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\2022\11\Logo-prophero-Blanco-02-1-1.svg
+Content Type: image/svg+xml
+
+Uri: https://novatium.com.es/wp-content/uploads/2022/11/Logo-prophero-Blanco-03.svg
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\2022\11\Logo-prophero-Blanco-03-1.svg
+Content Type: image/svg+xml
+
+Uri: https://novatium.com.es/wp-content/uploads/2022/11/Logo-prophero-Blanco-04-1.svg
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\2022\11\Logo-prophero-Blanco-04-1-1.svg
+Content Type: image/svg+xml
+
+Uri: https://novatium.com.es/wp-content/uploads/2022/11/Logo-prophero-Blanco-05-1.svg
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\2022\11\Logo-prophero-Blanco-05-1-1.svg
+Content Type: image/svg+xml
+
+Uri: https://novatium.com.es/wp-content/uploads/2022/11/Logo-prophero-Blanco-06-1.svg
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\2022\11\Logo-prophero-Blanco-06-1-1.svg
+Content Type: image/svg+xml
+
+Uri: https://novatium.com.es/wp-content/uploads/2022/11/Logo-prophero-Blanco_Mesa-de-trabajo-1-1.svg
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\2022\11\Logo-prophero-Blanco_Mesa-de-trabajo-1-1-1.svg
+Content Type: image/svg+xml
+
+Uri: https://novatium.com.es/wp-content/uploads/2022/11/Responsive-blanco-08.svg
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\2022\11\Responsive-blanco-08-1.svg
+Content Type: image/svg+xml
+
+Uri: https://novatium.com.es/wp-content/uploads/2023/09/cropped-play_store_512-180x180.png
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\2023\09\cropped-play_store_512-180x180-1.png
+Content Type: image/png
+
+Uri: https://novatium.com.es/wp-content/uploads/2023/09/cropped-play_store_512-192x192.png
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\2023\09\cropped-play_store_512-192x192-1.png
+Content Type: image/png
+
+Uri: https://novatium.com.es/wp-content/uploads/2023/09/cropped-play_store_512-32x32.png
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\2023\09\cropped-play_store_512-32x32-1.png
+Content Type: image/png
+
+Uri: https://novatium.com.es/wp-content/uploads/2023/09/PropHero_Brand-Assets_Wordmark_White.svg
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\2023\09\PropHero_Brand-Assets_Wordmark_White-1.svg
+Content Type: image/svg+xml
+
+Uri: https://novatium.com.es/wp-content/uploads/2024/04/3-2.png
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\2024\04\3-2-1.png
+Content Type: image/png
+
+Uri: https://novatium.com.es/wp-content/uploads/2024/04/4-1-e1729074759969.png
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\2024\04\4-1-e1729074759969-1.png
+Content Type: image/png
+
+Uri: https://novatium.com.es/wp-content/uploads/2024/04/5-e1729075937553.png
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\2024\04\5-e1729075937553-1.png
+Content Type: image/png
+
+Uri: https://novatium.com.es/wp-content/uploads/2024/04/6-e1729074797387.png
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\2024\04\6-e1729074797387-1.png
+Content Type: image/png
+
+Uri: https://novatium.com.es/wp-content/uploads/2024/04/7-e1729074781506.png
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\2024\04\7-e1729074781506-1.png
+Content Type: image/png
+
+Uri: https://novatium.com.es/wp-content/uploads/2024/04/9-e1729075831483.png
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\2024\04\9-e1729075831483-1.png
+Content Type: image/png
+
+Uri: https://novatium.com.es/wp-content/uploads/astra-addon/astra-addon-6800068bbfa3d7-25204747.css?ver=4.10.0
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\astra-addon\astra-addon-6800068bbfa3d7-25204747-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/uploads/astra-addon/astra-addon-6800068bbfbba5-50443843.js?ver=4.10.0
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\astra-addon\astra-addon-6800068bbfbba5-50443843-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-content/uploads/elementor/css/custom-frontend.min.css?ver=1744917362
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\elementor\css\custom-frontend.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/uploads/elementor/css/custom-widget-icon-list.min.css?ver=1744917362
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\elementor\css\custom-widget-icon-list.min-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/uploads/elementor/css/post-15148.css?ver=1748918568
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\elementor\css\post-15148-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/uploads/elementor/css/post-19761.css?ver=1744917395
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\elementor\css\post-19761-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/uploads/elementor/css/post-23434.css?ver=1744917510
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\elementor\css\post-23434-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-content/uploads/elementor/css/post-5.css?ver=1744917362
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-content\uploads\elementor\css\post-5-1.css
+Content Type: text/css
+
+Uri: https://novatium.com.es/wp-includes/js/dist/a11y.min.js?ver=3156534cc54473497e14
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-includes\js\dist\a11y.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-includes/js/dist/api-fetch.min.js?ver=3623a576c78df404ff20
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-includes\js\dist\api-fetch.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-includes/js/dist/dom-ready.min.js?ver=f77871ff7694fffea381
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-includes\js\dist\dom-ready.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-includes\js\dist\hooks.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-includes\js\dist\i18n.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-includes/js/dist/url.min.js?ver=c2964167dfe2477c14ea
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-includes\js\dist\url.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-includes\js\dist\vendor\wp-polyfill.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-includes\js\jquery\jquery-migrate.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-includes\js\jquery\jquery.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-includes\js\jquery\ui\core.min-1.js
+Content Type: application/javascript
+
+Uri: https://novatium.com.es/wp-json/
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-json\index-1.htm
+Content Type: application/json
+
+Uri: https://novatium.com.es/wp-json/oembed/1.0/embed?url=https:%2F%2Fnovatium.com.es%2Fllamada%2F
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-json\oembed\1.0\embed-2
+Content Type: application/json
+
+Uri: https://novatium.com.es/wp-json/oembed/1.0/embed?url=https:%2F%2Fnovatium.com.es%2Fllamada%2F&format=xml
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-json\oembed\1.0\embed-3
+Content Type: text/xml
+
+Uri: https://novatium.com.es/wp-json/wp/v2/pages/15148
+File Name: C:\Downloaded Web Sites\novatium.com.es\wp-json\wp\v2\pages\15148-1
+Content Type: application/json
+
+Uri: https://px.ads.linkedin.com/collect/?pid=4052130&fmt=gif&liSync=true
+File Name: C:\Downloaded Web Sites\novatium.com.es\collect\index-1.htm
+Content Type: image/gif
+
+Uri: https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js
+File Name: C:\Downloaded Web Sites\novatium.com.es\bootstrap\v5\tp.widget.bootstrap.min-1.js
+Content Type: application/x-javascript
+
+Uri: https://www.facebook.com/tr?id=1648095478882905&ev=PageView&noscript=1&cd[page_title]=Reserva+una+Llamada&cd[post_type]=page&cd[post_id]=15148&cd[plugin]=PixelYourSite&cd[user_role]=guest&cd[event_url]=novatium.com.es%2Fllamada%2F
+File Name: C:\Downloaded Web Sites\novatium.com.es\tr-1
+Content Type: text/plain
+
+Uri: https://www.googleoptimize.com/optimize.js?id=OPT-MTKSD52
+File Name: C:\Downloaded Web Sites\novatium.com.es\optimize-1.js
+Content Type: application/javascript
+

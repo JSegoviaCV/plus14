@@ -1,0 +1,10 @@
+# Robots.txt para Novatium - Marzo 2026
+User-agent: *
+Allow: /
+
+# Bloquear archivos de sistema y carpetas sensibles (Opcional pero recomendado)
+Disallow: /cgi-bin/
+Disallow: /tmp/
+
+# Declaración del Sitemap Maestro (Sitemap Index)
+Sitemap: https://novatium.com.es/sitemap.xml

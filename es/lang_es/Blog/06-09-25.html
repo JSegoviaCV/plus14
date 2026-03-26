@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+
+<head>
+    <link rel="canonical" href="https://novatium.com.es/blog/inteligencia-artificial-tokens" />
+    <meta property="og:url" content="https://novatium.com.es/blog/inteligencia-artificial-tokens" />
+    <link rel="alternate" hreflang="es-es" href="https://novatium.com.es/blog/inteligencia-artificial-tokens" />
+    <link rel="alternate" hreflang="es-ar" href="https://novatium.com.ar/blog/inteligencia-artificial-tokens" />
+    <link rel="alternate" hreflang="x-default" href="https://novatium.com.es/blog/inteligencia-artificial-tokens" />
+    <link rel="alternate" hreflang="en" href="https://novatium.com.es/en/blog/artificial-intelligence-tokens" />
+<title>IA y Consumo de Tokens: Eficiencia en el Help Desk | Blog Novatium</title>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Descubre cómo la Inteligencia Artificial consume tokens y de qué manera esta tecnología está revolucionando la eficiencia y respuesta en los servicios de Help Desk.">
+    <meta name="robots" content="index, follow">
+    <meta name="keywords" content="Inteligencia Artificial, Tokens IA, Help Desk Eficiente, Automatización de Soporte, Innovación Tecnológica">
+
+    <meta property="og:title" content="Cómo la Inteligencia Artificial consume tokens y optimiza el soporte | Novatium" />
+    <meta property="og:type" content="article" />
+    <meta property="og:description" content="Entiende el funcionamiento de la IA aplicada al soporte técnico y la importancia de la gestión de tokens." />
+    <meta property="og:image" content="https://novatium.com.es/img/Novatium-Img/img-es/blogs/06-09-25/helpdesk.webp" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="IA y Tokens: El futuro del Help Desk | Novatium" />
+    <meta name="twitter:description" content="¿Qué son los tokens en IA y cómo impactan en la atención al cliente?" />
+    <meta name="twitter:image" content="https://novatium.com.es/img/Novatium-Img/img-es/blogs/06-09-25/helpdeskmeta.webp" />
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="shortcut icon" href="/img/Logo/favicon.svg" type="image/svg+xml">
+    <script type="text/javascript" src="../../js/main.js"></script>
+</head>
+
+<body class="default-device bodyclass">
+    <div id="top"></div>
+    <div class="navbar-closer hidden"></div>
+    <nav class="navbar navbar-expand-xl">
+        <div class="nav-wrapper d-flex justify-content-between">
+            <a href="/" aria-label="LogoNovatium">
+                <img class="navbar-brand" src="/img/Logo/LogoNovatium.svg" alt="LogoNovatium">
+            </a>
+            <div class="mobile-top-wrapper">
+                <ul class="navbar-list level-0-mobile">
+                </ul>
+                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarLevel0Collapse" aria-controls="navbarLevel0Collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon">
+                        <span class="navbar-toggler-bar"></span>
+                        <span class="navbar-toggler-bar"></span>
+                        <span class="navbar-toggler-bar"></span>
+                    </span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Comienzo del Menú -->
+        <div class="collapse navbar-collapse" id="navbarLevel0Collapse">
+            <div class="navbar-left">
+                <ul class="navbar-list level-0">
+                    <li class="navbar-list-item">
+                        <a href="/" class="navbar-link is-overview" data-toggle="" data-target="#collapseLeft5" aria-controls="collapseLeft5" role="button" aria-expanded="false" onclick="EMEAL.EVENTS.trackNavbar(0,'Inicio')">
+                            Inicio </a>
+                    </li>
+                    <li class="navbar-list-item">
+                        <a href="/sobre-nosotros" class="navbar-link is-overview" data-toggle="" data-target="#collapseLeft5" aria-controls="collapseLeft5" role="button" aria-expanded="false" onclick="EMEAL.EVENTS.trackNavbar(0,'Nosotros')">
+                            Nosotros </a>
+                    </li>
+                    <li class="navbar-list-item">
+                        <a href="##" class="navbar-link has-children collapsed" data-bs-toggle="collapse" data-bs-target="#collapseLeft1" aria-controls="collapseLeft1" role="button" aria-expanded="false" onclick="EMEAL.EVENTS.trackNavbar(0,'Services')">
+                            Servicios</a>
+                        <div class="container-fluid">
+                            <div class="row">
+                                <div class="col-xl-12">
+                                    <div class="collapse" id="collapseLeft1">
+                                        <div class="row">
+                                            <div class="col-xl-4">
+                                                <ul class="navbar-list level-1">
+                                                    <li class="navbar-list-item">
+                                                        <a href="/bpo" class="navbar-link has-children collapsed" data-bs-toggle="collapse" data-bs-target="#collapseSubLeft0" aria-controls="collapseSubLeft0" role="button" aria-expanded="false" onclick="EMEAL.EVENTS.trackNavbar(1,'BPO')">
+                                                            Business Process Outsourcing (BPO) </a>
+                                                        <ul class="navbar-list level-2 collapse" id="collapseSubLeft0">
+                                                            <li class="navbar-list-item">
+                                                                <a href="/outsourcing-it" class="navbar-link " onclick="EMEAL.EVENTS.trackNavbar(2,'TI')">Tecnologías
+                                                                    de la Información (TI)</a>
+                                                            </li>
+                                                            <li class="navbar-list-item">
+                                                                <a href="/finanzas" class="navbar-link " onclick="EMEAL.EVENTS.trackNavbar(2,'TI')">Finanzas</a>
+                                                            </li>
+                                                            <li class="navbar-list-item">
+                                                                <a href="/contact-center" class="navbar-link " onclick="EMEAL.EVENTS.trackNavbar(2,'Cliente')">Contact
+                                                                    Center</a>
+                                                            </li>
+                                                            <li class="navbar-list-item">
+                                                                <a href="/cadena-de-suministro" class="navbar-link " onclick="EMEAL.EVENTS.trackNavbar(2,'Cliente')">Supply
+                                                                    Chain</a>
+                                                            </li>
+                                                            <li class="navbar-list-item">
+                                                                <a href="/recursos-humanos" class="navbar-link " onclick="EMEAL.EVENTS.trackNavbar(2,'RH')">Recursos
+                                                                    Humanos</a>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                            <div class="col-xl-4">
+                                                <ul class="navbar-list level-1">
+                                                    <li class="navbar-list-item">
+                                                        <a href="/transformacion-digital" class="navbar-link has-children collapsed" data-bs-toggle="collapse" data-bs-target="#collapseSubLeft1" aria-controls="collapseSubLeft1" role="button" aria-expanded="false" onclick="EMEAL.EVENTS.trackNavbar(1,'BPO')">
+                                                            Transformación Digital (TD) </a>
+                                                        <ul class="navbar-list level-2 collapse" id="collapseSubLeft1">
+                                                            <li class="navbar-list-item">
+                                                                <a href="/ia-bot" class="navbar-link " onclick="EMEAL.EVENTS.trackNavbar(2,'InteligenciaArtificial')">
+                                                                    IA-BOT</a>
+                                                                <div class=" featured-col">
+                                                                </div>
+                                                            </li>
+                                                            <li class="navbar-list-item">
+                                                                <a href="/automatizacion-de-procesos" class="navbar-link " onclick="EMEAL.EVENTS.trackNavbar(2,'clm')">
+                                                                    Automatización de Flujos de Trabajo</a>
+                                                                <div class=" featured-col">
+                                                                </div>
+                                                            </li>
+                                                            <li class="navbar-list-item">
+                                                                <a href="/clm" class="navbar-link " onclick="EMEAL.EVENTS.trackNavbar(2,'clm')">
+                                                                    Contract Life Cycle Management</a>
+                                                                <div class=" featured-col">
+                                                                </div>
+                                                            </li>
+                                                            <li class="navbar-list-item">
+                                                                <a href="/compliance" class="navbar-link " onclick="EMEAL.EVENTS.trackNavbar(2,'Compliance')">
+                                                                    Compliance</a>
+                                                                <div class=" featured-col">
+                                                                </div>
+
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="navbar-list-item">
+                        <a href="/industrias" class="navbar-link is-overview" data-toggle="" data-target="#collapseLeft5" aria-controls="collapseLeft5" role="button" aria-expanded="false" onclick="EMEAL.EVENTS.trackNavbar(0,'Industrias')">
+                            Industrias </a>
+                    </li>
+                    <li class="navbar-list-item">
+                        <a href="/talentos" class="navbar-link is-overview" data-toggle="" data-target="#collapseLeft5" aria-controls="collapseLeft5" role="button" aria-expanded="false" onclick="EMEAL.EVENTS.trackNavbar(0,'Industrias')">
+                            Talento</a>
+                    </li>
+                    <li class="navbar-list-item">
+                        <a href="/blog" class="navbar-link is-overview" data-toggle="" data-target="#collapseLeft5" aria-controls="collapseLeft5" role="button" aria-expanded="false" onclick="EMEAL.EVENTS.trackNavbar(0,'blogs')">
+                            Blog</a>
+                    </li>
+                    <li class="navbar-list-item">
+                        <a href="/contacto" class="navbar-link is-overview" data-toggle="" data-target="#collapseLeft5" aria-controls="collapseLeft5" role="button" aria-expanded="false" onclick="EMEAL.EVENTS.trackNavbar(0,'Contacto')">
+                            Contacto </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="navbar-right">
+                <ul class="navbar-list level-0">
+                    <li class="navbar-list-item footer-link">
+                        <a href="javascript:void(0)" class="navbar-link has-icon text-hidden has-children is-search collapsed" data-bs-toggle="collapse" data-bs-target="#collapseRight0" role="button" aria-expanded="false" aria-controls="collapseRight0">
+                            <img class=" navbar-link-icon" src="/img/icons/search.svg" alt="Search" ><span class="navbar-link-text">Search</span>
+                        </a>
+                        <div class="container-fluid is-search">
+                            <div class="row justify-content-center">
+                                <div class="col-xl-5">
+                                    <div class="collapse" id="collapseRight0">
+                                        <div class="search-wrapper py-5">
+                                            <form class="search search-input-js-component" action="/buscar">
+                                                <div class="input-group">
+                                                    <input type="search" class="form-control" placeholder="&#191;Qu&#233; est&#225;s buscando?" aria-label="aria-label" name="keyword" data-searchinputitemid="{71595D03-76E2-4784-A5CD-376B9ED0A80F}" data-autocomplete="1">
+                                                    <div class="input-group-appendx">
+                                                        <button type="submit" class="btn btn-secondary ">
+                                                            Search
+                                                            <div class="cta-search">
+                                                                <div class="icon">
+                                                                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16">
+                                                                        <path d="M11.435 10.063h-.723l-.256-.247a5.92 5.92 0 001.437-3.87 5.946 5.946 0 10-5.947 5.947 5.92 5.92 0 003.87-1.437l.247.256v.723L14.637 16 16 14.637l-4.565-4.574zm-5.489 0A4.111 4.111 0 011.83 5.946 4.111 4.111 0 015.946 1.83a4.111 4.111 0 014.117 4.116 4.111 4.111 0 01-4.117 4.117z" fill="#141414" fill-rule="evenodd"></path>
+                                                                    </svg>
+                                                                </div>
+                                                            </div>
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                                <div class="tt-menu">
+                                                </div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="navbar-list-item footer-link social-Icons">
+                        <a href="/en/blog/artificial-intelligence-tokens" class="has-icon text-hidden is-search navbar-link navbar-link-image-only " data-target="#collapseRight0 " role="button ">
+                            <img class="navbar-link-icon " src="/img/icons/world.svg" aria-hidden="true"><span class="navbar-link-text ">English language</span>
+                        </a>
+                    </li>
+                    <li class="navbar-list-item">
+                        <a href="/contacto#contact" class="navbar-link btn btn-primary" target="" onclick="EMEAL.EVENTS.trackNavbar(0,'contact_us')">Contactanos</a>
+                    </li>
+                    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Fin del Menú -->
+
+    <div class="modal country-selector-modal fade" id="countrySelectorModal" tabindex="0" aria-labelledby="countrySelectorModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content country-selector-modal-content">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-sm-12">
+                            <div class="new_countrySelect-container">
+                                <div class="new_countrySelect-header">
+                                    <span id="display_title_CountrySelector"></span>
+                                    <span class="mob-d-none" id="closeHeader_CountrySelector" data-bs-toggle="modal" data-bs-target="#countrySelectorModal" data-bs-dismiss="modal"><i class="fa-solid fa-xmark"></i></span>
+                                </div>
+                                <div class="new_countrySelect-CurrentLabel" id="new_countrySelect-CurrentLabel">
+                                </div>
+                                <div class="new_countrySelect-inputArea">
+                                    <label for="inputCountry" id="display_label_CountrySelector"></label>
+                                    <div class="new_countrySelector_Inputcntr">
+                                        <input type="text" id="inputCountry" onkeyup="countryFilterFunc(this.value)" autocomplete="off">
+                                        <span id="country_search" class="country_search"><i class="fa-solid fa-magnifying-glass"></i></span>
+                                        <span id="country_search_close" class="country_search_close" onclick="resetCountryList()"><i class="fa-solid fa-circle-xmark"></i></span>
+                                    </div>
+
+                                </div>
+                                <div class="new_countrySelect-suggestArea" id="new_countrySelectSuggestion"></div>
+                                <div class="new_countrySelect-notAvailable" id="new_countrySelectnotAvailable">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <input type="hidden" id="cs-targetHostname" value="novatium.com.ar">
+        <input type="hidden" id="cs-virtualFolder" value="/">
+        <input type="hidden" id="cs-language" value="es-ES">
+    </div>
+    <div class="collapse is-search" id="collapseSearch">
+        <div class="search-wrapper py-5">
+            <form class="search search-input-js-component" action="/buscar">
+                <div class="input-group">
+                    <input type="search" class="form-control" placeholder="&#191;Qu&#233; est&#225;s buscando?" aria-label="aria-label" name="keyword" data-searchinputitemid="{71595D03-76E2-4784-A5CD-376B9ED0A80F}" data-autocomplete="1">
+                    <div class="input-group-appendx">
+                        <button type="submit" class="btn btn-secondary ">
+                            Search
+                            <div class="cta-search">
+                                <div class="icon">
+                                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16">
+                                        <path d="M11.435 10.063h-.723l-.256-.247a5.92 5.92 0 001.437-3.87 5.946 5.946 0 10-5.947 5.947 5.92 5.92 0 003.87-1.437l.247.256v.723L14.637 16 16 14.637l-4.565-4.574zm-5.489 0A4.111 4.111 0 011.83 5.946 4.111 4.111 0 015.946 1.83a4.111 4.111 0 014.117 4.116 4.111 4.111 0 01-4.117 4.117z" fill="#141414" fill-rule="evenodd"></path>
+                                    </svg>
+                                </div>
+                            </div>
+
+                        </button>
+                    </div>
+
+                </div>
+                <div class="tt-menu">
+
+                </div>
+            </form>
+        </div>
+    </div>
+
+    
+    <div class="jumbotron-fluid is-article bg-primary ">
+        <div class="hero-titles">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-7">
+                        <div class="hero-content"><br>
+                            <p class="tag">Sabado, 6 de septiembre de 2025</p>
+                            <h1 class=""> Del ticket a la experiencia: el CAU como motor de productividad</h1>
+                            <p class="is-x-large"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-image" style="background-image: url(/img/Novatium-Img/img-es/blogs/06-09-25/helpdesk.webp) ">
+        </div>
+    </div>
+
+
+    <section id="main" class="article-wrapper">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-7 ">
+                    <article id="articleTask">
+                        <div class="wysiwyg-content">
+                            <p>
+                                El soporte IT tradicional —esa “mesa de ayuda” que resolvía tickets e incidencias
+                                técnicas— está cambiando. Hoy, las organizaciones más eficientes están convirtiendo esa
+                                función en un <b>Centro de Atención al Usuario (CAU)</b> estratégico, orientado a
+                                resultados.
+                                ¿Por qué? Porque <b>cada interacción con el área de soporte es una oportunidad para
+                                    aumentar la productividad, mejorar la experiencia interna y reducir los costos
+                                    operativos.</b>.
+                            <p>
+                                <b> Problemas comunes del soporte IT que las empresas ya no pueden ignorar</b>
+                            </p>
+                            <p>
+                                En muchas organizaciones, el área de soporte enfrenta desafíos que frenan su potencial:
+                            </p>
+                            <ul>
+                                <li><b>Tiempos de respuesta largos</b> que afectan la continuidad operativa</li>
+                                <li><b>Incidentes recurrentes</b> que nunca se resuelven de raíz</li>
+                                <li><b>Sistemas desconectados </b>(correo, ERP, CRM) que dificultan el seguimiento</li>
+                                <li><b>Soporte reactivo</b>, que solo actúa cuando el problema ya impactó</li>
+                                <li><b>Falta de visibilidad sobre métricas reales </b>de desempeño</li>
+                                <li>Equipos desbordados por tareas <b>repetitivas o administrativas</b>, que podrían
+                                    automatizarse</li>
+                            </ul>
+                            <p>
+                                El resultado: usuarios frustrados, áreas de negocio que pierden horas valiosas, y
+                                talento técnico ocupado en tareas de bajo valor.
+                            </p>
+                            <p>
+                                <b> De la mesa de ayuda al centro de experiencia (CAU)</b>.
+                            </p>
+
+                            <p>
+                                En Novatium, acompañamos a empresas y entidades públicas en esta evolución. Lo hacemos
+                                combinando:
+                            </p>
+
+                            <ul>
+                                <li> <b>Consultoría especializada en soporte IT,</b></li>
+                                <li><b>Automatización inteligente</b> (con o sin IA, según el caso),</li>
+                                <li><b>Rediseño de procesos orientado a experiencia de usuario</b>.</li>
+
+                            </ul>
+
+                            <p>
+                                El objetivo ya no es solo “resolver tickets”. El nuevo soporte IT:
+                            </p>
+
+                            <ul>
+                                <li> <b>Previene incidentes</b>, identificando causas raíz antes de que escalen,</li>
+                                <li><b>Automatiza flujos repetitivos</b> como desbloqueos, reseteos o derivaciones,</li>
+                                <li><b>Mide su impacto en eficiencia real</b>, no solo en volumen de tickets cerrado
+                                </li>
+                                <li><b>Brinda visibilidad</b> a otras áreas para mejorar decisiones.</li>
+                            </ul>
+                            <p>
+                                <b>Recursos preparados, con estándar internacional</b>
+                            </p>
+                            <p>
+                                Uno de los diferenciales de Novatium es la <b>formación especializada de los perfiles
+                                    que ofrecemos para proyectos de CAU</b>.
+                            </p>
+                            <p>
+                                Nuestros equipos no solo tienen experiencia técnica, sino que además:
+                            </p>
+
+                            <ul>
+                                <li>Se capacitan con la <b>currícula oficial del Service Desk Institute (SDI)</b>,</li>
+                                <li>Incorporan <b>mejores prácticas globales en gestión de soporte y experiencia de
+                                        usuario</b>,</li>
+                                <li>Reciben entrenamientos regulares en <b>comunicación efectiva, resolución de
+                                        conflictos y metodologías ágiles</b>,</li>
+                                <li>Operan con herramientas modernas de gestión, métricas y SLA.</li>
+                                <p><!-- icon666.com - MILLIONS OF FREE VECTOR ICONS --><svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink svg" width="35" height="35" x="0px" y="0px" viewbox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve">
+                                        <path style="fill:#FEA832;" d="M316,433.1V467c0,24.899-20.099,45-45,45h-30c-24.901,0-45-20.101-45-45v-33.9 c0-8.401,6.599-16,15-16h90C309.401,417.1,316,424.699,316,433.1z"></path>
+                                        <path style="fill:#FE9923;" d="M316,433.1V467c0,24.899-20.099,45-45,45h-15v-94.9h45C309.401,417.1,316,424.699,316,433.1z"></path>
+                                        <path style="fill:#FEDB41;" d="M256,121c-10.8,0-21.599,1.199-32.401,3.9C175.6,136,136.901,174.099,125.2,221.8 c-11.7,47.999,1.8,96.599,36.299,130.499C173.8,364.6,181,382.899,181,402.7v3.3c0,24.899,20.099,46,45,46h60 c24.901,0,45-21.101,45-46v-3.3c0-19.501,7.5-38.401,20.7-51.301C376.901,325.899,391,292,391,256C391,180.399,329.801,121,256,121z "></path>
+                                        <path style="fill:#FFCC33;" d="M391,256c0,36-14.099,69.899-39.3,95.4c-13.2,12.9-20.7,31.8-20.7,51.3v3.3c0,24.899-20.099,46-45,46 h-30V121C329.801,121,391,180.399,391,256z"></path>
+                                        <g>
+                                            <path style="fill:#FEA832;" d="M118.114,139.325L75.692,96.903c-5.859-5.859-5.859-15.352,0-21.211s15.352-5.859,21.211,0 l42.422,42.422c5.859,5.859,5.859,15.352,0,21.211C133.466,145.185,123.974,145.185,118.114,139.325z"></path>
+                                            <path style="fill:#FEA832;" d="M76,271H15c-8.291,0-15-6.709-15-15s6.709-15,15-15h61c8.291,0,15,6.709,15,15 C91,264.291,84.291,271,76,271z"></path>
+                                        </g>
+                                        <g>
+                                            <path style="fill:#FE9923;" d="M497,271h-61c-8.291,0-15-6.709-15-15s6.709-15,15-15h61c8.291,0,15,6.709,15,15 C512,264.291,505.291,271,497,271z"></path>
+                                            <path style="fill:#FE9923;" d="M372.675,139.325c-5.859-5.859-5.859-15.352,0-21.211l42.422-42.422 c5.859-5.859,15.352-5.859,21.211,0s5.859,15.352,0,21.211l-42.422,42.422C388.026,145.185,378.534,145.185,372.675,139.325z"></path>
+                                        </g>
+                                        <path style="fill:#FEA832;" d="M271,15v61c0,8.399-6.599,15-15,15s-15-6.601-15-15V15c0-8.401,6.599-15,15-15S271,6.599,271,15z"></path>
+                                        <path style="fill:#FE9923;" d="M271,15v61c0,8.399-6.599,15-15,15V0C264.401,0,271,6.599,271,15z"></path>
+                                    </svg><b> Novatium es gold partner del SDI en Latinoamérica</b>, lo que nos
+                                    posiciona
+                                    como
+                                    referentes en estándares internacionales de excelencia en soporte.</p>
+
+                            </ul>
+                            <p>
+                                <b>¿Estás listo para profesionalizar tu CAU?</b>
+                            </p>
+                            <p>
+                                Si estás evaluando mejorar tu estructura de soporte interno o modernizar tu Centro de
+                                Atención al Usuario, quizás es momento de agendar una sesión estratégica. En menos de
+                                una hora podemos mostrarte cómo empresas como la tuya ya lograron:
+                            </p>
+                            <ul>
+                                <li>Reducir tiempos de respuesta,</li>
+                                <li>Mejorar la satisfacción del usuario interno,</li>
+                                <li>Liberar talento para tareas de mayor valor.</li>
+
+
+                            </ul>
+                            <p>
+                                La usamos cuando hace falta. <b> No para justificar una herramienta, sino para resolver
+                                    un problema real.</b>
+
+                            </p>
+                            <p>
+                                <b>¿Querés llevar tu soporte IT al siguiente nivel?</b>
+
+                            </p>
+
+                            <p>
+                                <!-- icon666.com - MILLIONS OF FREE VECTOR ICONS --><svg id="paper_x5F_plane" enable-background="new 0 0 195 195" viewbox="0 0 195 195" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink svg" width="35" height="35">
+                                    <lineargradient id="icon_1_" gradientunits="userSpaceOnUse" x1="97.5" x2="97.5" y1="35.992" y2="159.008">
+                                        <stop offset="0" stop-color="#09c4f9"></stop>
+                                        <stop offset="1" stop-color="#0163ec"></stop>
+                                    </lineargradient>
+                                    <path id="icon_33_" d="m171 36.1c-.9.3-1.7.7-2.6 1-39.8 16.4-79.7 32.8-119.5 49.2-8.6 3.5-17.2 7.1-25.7 10.8-.7.3-1.5 1.1-1.7 1.9-.1.4.9 1.2 1.6 1.6.8.5 1.7.8 2.6 1.1 14.3 5.8 28.5 11.6 42.8 17.2.2.1.4.2.5.2l3.4 36.9c0 .5.2 1 .4 1.5.7 1.5 2.7 2 4.1.9 8.1-6.7 16.1-13.4 24-20.3 1.8-1.6 3.2-1.6 5.3-.5 11.2 6.1 22.5 12 33.8 18 6.7 3.5 6.7 3.5 8.4-3.9 6.8-30.4 13.5-60.8 20.3-91.3 1.6-7.4 3.3-14.8 4.9-22.2 0-1.7-.9-2.6-2.6-2.1zm-26.5 28.9c-18 19.8-36 39.7-54 59.5-1 1.1-1.9 2.4-2.6 3.7-3.4 6.5-6.8 13.1-10.2 19.6l-2.6-28.2c.2-.5.6-.9.9-1.2 24.6-20.3 49.4-40.5 74.1-60.8.2-.2.4-.3.6-.4.1.1.3.2.4.3-2.1 2.5-4.3 5-6.6 7.5z" fill="url(#icon_1_)"></path>
+                                </svg> <a class="link" href="/contacto#contact">Escribinos. En
+                                    Novatium, el soporte es solo el comienzo.</a>
+
+
+                            </p>
+
+                        </div>
+
+                    </article>
+                </div>
+                <div class="col-lg-5 mt-5">
+                    <aside class="article-sidebar" id="articleSidebar">
+                        <div class="article-author-info">
+                            <div class="author-image has-bg-pattern">
+                                <img src="/img/Novatium-Img/img-es/blogs/author/MOrlando.webp" alt="">
+                            </div>
+                            <div class="author-info ">
+                                <h6>María Emilia Orlando</h6>
+                                <p class="is-small">Business Development Manager <br> <b>NOVATIUM</b></p>
+                                <a href="https://www.linkedin.com/in/mariaemiliaorlando/" class="cta text ">Linkedin
+                                    Profile</a>
+                            </div>
+                        </div>
+
+
+                        <div id="stickySidebarContent">
+                            <div class="grouped-social-icons">
+                                <div class="social-icons ">
+                                    <p>Nuestras redes:</p>
+                                    <a href="mailto:contacto@novatium.com.ar" class="social-icon icon-email" target="_blank" aria-label="email"></a>
+                                    <a href="https://www.facebook.com/profile.php?id=100063789106166" class="social-icon icon-tiktok" target="_blank" aria-label="Facebook"></a>
+                                    <a href="https://www.linkedin.com/company/novatium-argentina-arl-s-a-/" class="social-icon icon-youtube" target="_blank" aria-label="youtube"></a>
+                                    <a href="https://wa.me/+5491132674980" class="social-icon icon-whatsapp" target="_blank" aria-label="whatsapp">
+                                    </a>
+
+
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </section><br>
+
+    <footer class="footer">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-12 col-xl-9">
+                    <div class="row mb-lg-4">
+                        <div class="col d-lg-flex align-items-xl-start">
+                            <img class="footer-logo mr-lg-4 " src="/img/Logo/LogoNovatium.svg" alt="Novatium logo">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-12 col-xl-3 d-xl-flex justify-content-xl-end">
+                    <div class="grouped-social-icons">
+                        <div class="social-icons ">
+                            <a href="https://www.linkedin.com/company/novatium-argentina-arl-s-a-/" class="social-icon icon-linkedin" target="_blank"></a>
+                            <a href="https://www.facebook.com/profile.php?id=100063789106166" class="social-icon icon-facebook" target="_blank"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-9">
+                <p class="footer-text">
+                    Copyright Novatium 2026 <br> NOVATIUM, Argentina, Rondeau 3274
+                </p>
+            </div>
+            <hr>
+            <div class="row">
+
+                <div class="col-xl-9">
+                    <ul class="footer-list mb-3">
+                        <li class="footer-list-item">
+                            <a href="/privacidad" class="footer-link">
+
+                                Política de Privacidad</a>
+                        </li>
+                        <li class="footer-list-item">
+                            <a href="/cookies" class="footer-link">
+
+                                Política de Cookies </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-xl-3 text-xl-right">
+                    <a href="#top" class="footer-link">
+                        Back To Top
+                        <img src="/img/icons/arrow-up-white.svg" alt="Up arrow" class="icon">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+
+    <!-- Start of HubSpot Embed Code -->
+    <script type="text/javascript" id="hs-script-loader" async="" defer="" src="../../144027721.js"></script>
+    <!-- End of HubSpot Embed Code -->
+</body>
+
+</html>

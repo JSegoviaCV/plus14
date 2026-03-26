@@ -1,0 +1,504 @@
+# ======================================================================
+# SECCIÓN 1 OPTIMIZACIÓN .HTACCESS - PLUS10 (ARGENTINA & ESPAÑA)
+# ======================================================================
+
+RewriteEngine On
+RewriteBase /
+
+# Redirección 301 de novatium-usa.com a novatium.com.ar
+RewriteCond %{HTTP_HOST} ^novatium-usa\.com$ [NC]
+RewriteRule ^(.*)$ https://novatium.com.ar/$1 [L,R=301]
+
+# ----------------------------------------------------------------------
+# 1. ACCESO, SEGURIDAD Y CONFIGURACIÓN GLOBAL
+# ----------------------------------------------------------------------
+
+# A. Forzar HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# B. Prevenir el listado de directorios
+Options -Indexes
+
+# C. Configuración de Index
+DirectoryIndex index.html
+
+# ----------------------------------------------------------------------
+# 2. RUTEÓ POR DOMINIO (Evita el error de "Demasiadas Redirecciones")
+# ----------------------------------------------------------------------
+
+# Si el dominio es .com.es y la URL no empieza con /es/, lo enviamos a /es/
+# Pero SOLO si no es una reescritura interna (REDIRECT_STATUS)
+RewriteCond %{HTTP_HOST} ^novatium\.com\.es$ [NC]
+RewriteCond %{REQUEST_URI} !^/es/
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteRule ^(.*)$ /es/$1 [L]
+
+# Si el dominio es .com.ar, servimos desde /ar/
+# IMPORTANTE: No forzamos /ar/ en la URL visible para evitar 404 en las Friendly URLs
+RewriteCond %{HTTP_HOST} ^novatium\.com\.ar$ [NC]
+RewriteCond %{REQUEST_URI} !^/ar/
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteRule ^(.*)$ /ar/$1 [L]
+
+# ----------------------------------------------------------------------
+# 3. DETECCIÓN POR IP (Solo para la Home)
+# ----------------------------------------------------------------------
+<IfModule mod_rewrite.c>
+    # Si es de España y pide la raíz exacta, enviamos a /es/
+    RewriteCond %{ENV:GEOIP_COUNTRY_CODE} ^ES$ [OR]
+    RewriteCond %{ENV:HTTP_GEOIP_COUNTRY_CODE} ^ES$
+    RewriteCond %{HTTP_USER_AGENT} !(googlebot|bingbot|slurp) [NC]
+    RewriteCond %{REQUEST_URI} ^/$
+    RewriteRule ^$ /es/ [L,R=302]
+    
+    # Si no es España, por defecto a la Home de Argentina
+    RewriteCond %{REQUEST_URI} ^/$
+    RewriteRule ^$ /ar/index.html [L]
+</IfModule>
+
+# ======================================================================
+# SECCIÓN 2 ESPAÑA (Prioridad: /es/) - OPTIMIZADA
+# ======================================================================
+
+# --- A. REDIRECCIONES 301 ESPAÑA (SEO - De URL vieja a Amigable) ---
+# Estas reglas detectan si alguien entra por la URL física y lo mueven a la amigable.
+# El uso de THE_REQUEST es fundamental para evitar el error de "demasiadas redirecciones".
+
+RewriteCond %{THE_REQUEST} \ /es/lang_es/bpt\.html [NC]
+RewriteRule ^ /es/transformacion-digital [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/aboutus\.html [NC]
+RewriteRule ^ /es/sobre-nosotros [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/contact_center\.html [NC]
+RewriteRule ^ /es/contact-center [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/Industries\.html [NC]
+RewriteRule ^ /es/industrias [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/IT\&Infrastructure\.html [NC]
+RewriteRule ^ /es/outsourcing-it [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/clm\.html [NC]
+RewriteRule ^ /es/clm [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/artificial_intelligence\.html [NC]
+RewriteRule ^ /es/ia-bot [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/blog\.html [NC]
+RewriteRule ^ /es/blog [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/bpo\.html [NC]
+RewriteRule ^ /es/bpo [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/Search/Search\.html [NC]
+RewriteRule ^ /es/buscar [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/Search/Search01\.html [NC]
+RewriteRule ^ /es/resultados [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/Search/Search02\.html [NC]
+RewriteRule ^ /es/busqueda-refinada [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/Search/Search03\.html [NC]
+RewriteRule ^ /es/busqueda-avanzada [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/compliance\.html [NC]
+RewriteRule ^ /es/compliance [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/contact\.html [NC]
+RewriteRule ^ /es/contacto [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/talents\.html [NC]
+RewriteRule ^ /es/talentos [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/privacy\.html [NC]
+RewriteRule ^ /es/privacidad [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/Supply-Chain\.html [NC]
+RewriteRule ^ /es/cadena-de-suministro [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/ourteam\.html [NC]
+RewriteRule ^ /es/automatizacion-de-procesos [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/cookies\.html [NC]
+RewriteRule ^ /es/cookies [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/thank\.html [NC]
+RewriteRule ^ /es/gracias [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/finance\.html [NC]
+RewriteRule ^ /es/finanzas [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/Human_Resources\.html [NC]
+RewriteRule ^ /es/recursos-humanos [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/index\.html [NC]
+RewriteRule ^ /es/en [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/aboutus\.html [NC]
+RewriteRule ^ /es/en/about-us [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/contact\.html [NC]
+RewriteRule ^ /es/en/contact [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/Industries\.html [NC]
+RewriteRule ^ /es/en/industries [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/bpo\.html [NC]
+RewriteRule ^ /es/en/bpo [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/IT\&Infrastructure\.html [NC]
+RewriteRule ^ /es/en/it-outsourcing [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/finance\.html [NC]
+RewriteRule ^ /es/en/finance [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/contact_center\.html [NC]
+RewriteRule ^ /es/en/contact-center [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/Supply-Chain\.html [NC]
+RewriteRule ^ /es/en/supply-chain [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/Human_Resources\.html [NC]
+RewriteRule ^ /es/en/human-resources [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/bpt\.html [NC]
+RewriteRule ^ /es/en/bpt [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/artificial_intelligence\.html [NC]
+RewriteRule ^ /es/en/ai-bot [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/ourteam\.html [NC]
+RewriteRule ^ /es/en/workflow-automation [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/clm\.html [NC]
+RewriteRule ^ /es/en/clm [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/compliance\.html [NC]
+RewriteRule ^ /es/en/compliance [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/talents\.html [NC]
+RewriteRule ^ /es/en/talents [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/blog\.html [NC]
+RewriteRule ^ /es/en/blog [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/privacy\.html [NC]
+RewriteRule ^ /es/en/privacy [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/cookies\.html [NC]
+RewriteRule ^ /es/en/cookies [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/thank\.html [NC]
+RewriteRule ^ /es/en/thank-you [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/Search/Search\.html [NC]
+RewriteRule ^ /es/en/search [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/Search/Search01\.html [NC]
+RewriteRule ^ /es/en/results [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/Search/Search02\.html [NC]
+RewriteRule ^ /es/en/refined-search [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/Search/Search03\.html [NC]
+RewriteRule ^ /es/en/advanced-search [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/Blog/07-09-25\.html [NC]
+RewriteRule ^ /es/blog/ia-y-procesamiento-de-tokens [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/Blog/06-09-25\.html [NC]
+RewriteRule ^ /es/blog/inteligencia-artificial-tokens [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/Blog/05-09-25\.html [NC]
+RewriteRule ^ /es/blog/transformacion-digital-y-automatizacion [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/Blog/04-09-25\.html [NC]
+RewriteRule ^ /es/blog/servicios-compartidos-finanzas [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_es/Blog/03-09-25\.html [NC]
+RewriteRule ^ /es/blog/experiencia-cliente-omnicanal [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/Blog/07-09-25\.html [NC]
+RewriteRule ^ /es/en/blog/ai-and-token-processing [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/Blog/06-09-25\.html [NC]
+RewriteRule ^ /es/en/blog/artificial-intelligence-tokens [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/Blog/05-09-25\.html [NC]
+RewriteRule ^ /es/en/blog/digital-transformation-and-automation [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/Blog/04-09-25\.html [NC]
+RewriteRule ^ /es/en/blog/shared-services-finance [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/lang_en/Blog/03-09-25\.html [NC]
+RewriteRule ^ /es/en/blog/customer-experience-omnichannel [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/automate-bot\.html [NC]
+RewriteRule ^ /es/automatizacion-bot [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/encuesta-calidad\.html [NC]
+RewriteRule ^ /es/gestion-calidad [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/finance\.html [NC]
+RewriteRule ^ /es/bpo-finanzas [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/Italy\.html [NC]
+RewriteRule ^ /es/business-italia [R=301,L]
+RewriteCond %{THE_REQUEST} \ /es/outsourcing-it\.html [NC]
+RewriteRule ^ /es/it-outsourcing [R=301,L]
+
+# --- B. FRIENDLY URLS ESPAÑA (Español) ---
+RewriteRule ^es/transformacion-digital$       es/lang_es/bpt.html [NC,L]
+RewriteRule ^es/sobre-nosotros$               es/lang_es/aboutus.html [NC,L]
+RewriteRule ^es/contact-center$               es/lang_es/contact_center.html [NC,L]
+RewriteRule ^es/industrias$                   es/lang_es/Industries.html [NC,L]
+RewriteRule ^es/outsourcing-it$               es/lang_es/IT&Infrastructure.html [NC,L]
+RewriteRule ^es/it-infrastructure$            es/lang_es/IT&Infrastructure.html [NC,L]
+RewriteRule ^es/clm$                          es/lang_es/clm.html [NC,L]
+RewriteRule ^es/ia-bot$                       es/lang_es/artificial_intelligence.html [NC,L]
+RewriteRule ^es/blog$                         es/lang_es/blog.html [NC,L]
+RewriteRule ^es/bpo$                          es/lang_es/bpo.html [NC,L]
+RewriteRule ^es/buscar$                       es/lang_es/Search/Search.html [NC,L]
+RewriteRule ^es/resultados$                   es/lang_es/Search/Search01.html [NC,L]
+RewriteRule ^es/busqueda-refinada$            es/lang_es/Search/Search02.html [NC,L]
+RewriteRule ^es/busqueda-avanzada$            es/lang_es/Search/Search03.html [NC,L]
+RewriteRule ^es/compliance$                   es/lang_es/compliance.html [NC,L]
+RewriteRule ^es/contacto$                     es/lang_es/contact.html [NC,L]
+RewriteRule ^es/talentos$                     es/lang_es/talents.html [NC,L]
+RewriteRule ^es/privacidad$                   es/lang_es/privacy.html [NC,L]
+RewriteRule ^es/cadena-de-suministro$         es/lang_es/Supply-Chain.html [NC,L]
+RewriteRule ^es/automatizacion-de-procesos$   es/lang_es/ourteam.html [NC,L]
+RewriteRule ^es/cookies$                      es/lang_es/cookies.html [NC,L]
+RewriteRule ^es/gracias$                      es/lang_es/thank.html [NC,L]
+RewriteRule ^es/finanzas$                     es/lang_es/finance.html [NC,L]
+RewriteRule ^es/recursos-humanos$             es/lang_es/Human_Resources.html [NC,L]
+
+# --- C. FRIENDLY URLS ESPAÑA (Inglés) ---
+RewriteRule ^es/en/?$                         es/lang_en/index.html [NC,L]
+RewriteRule ^es/en/index$                     es/lang_en/index.html [NC,L]
+RewriteRule ^es/en/about-us$                  es/lang_en/aboutus.html [NC,L]
+RewriteRule ^es/en/contact$                   es/lang_en/contact.html [NC,L]
+RewriteRule ^es/en/industries$                es/lang_en/Industries.html [NC,L]
+RewriteRule ^es/en/bpo$                       es/lang_en/bpo.html [NC,L]
+RewriteRule ^es/en/it-outsourcing$            es/lang_en/IT&Infrastructure.html [NC,L]
+RewriteRule ^es/en/it-infrastructure$         es/lang_en/IT&Infrastructure.html [NC,L]
+RewriteRule ^es/en/finance$                   es/lang_en/finance.html [NC,L]
+RewriteRule ^es/en/contact-center$            es/lang_en/contact_center.html [NC,L]
+RewriteRule ^es/en/supply-chain$              es/lang_en/Supply-Chain.html [NC,L]
+RewriteRule ^es/en/human-resources$           es/lang_en/Human_Resources.html [NC,L]
+RewriteRule ^es/en/digital-transformation$    es/lang_en/bpt.html [NC,L]
+RewriteRule ^es/en/bpt$                       es/lang_en/bpt.html [NC,L]
+RewriteRule ^es/en/ai-bot$                    es/lang_en/artificial_intelligence.html [NC,L]
+RewriteRule ^es/en/workflow-automation$       es/lang_en/ourteam.html [NC,L]
+RewriteRule ^es/en/clm$                       es/lang_en/clm.html [NC,L]
+RewriteRule ^es/en/compliance$                es/lang_en/compliance.html [NC,L]
+RewriteRule ^es/en/talents$                   es/lang_en/talents.html [NC,L]
+RewriteRule ^es/en/blog$                      es/lang_en/blog.html [NC,L]
+RewriteRule ^es/en/privacy$                   es/lang_en/privacy.html [NC,L]
+RewriteRule ^es/en/cookies$                   es/lang_en/cookies.html [NC,L]
+RewriteRule ^es/en/thank-you$                 es/lang_en/thank.html [NC,L]
+RewriteRule ^es/en/search$                    es/lang_en/Search/Search.html [NC,L]
+RewriteRule ^es/en/results$                   es/lang_en/Search/Search01.html [NC,L]
+RewriteRule ^es/en/refined-search$            es/lang_en/Search/Search02.html [NC,L]
+RewriteRule ^es/en/advanced-search$           es/lang_en/Search/Search03.html [NC,L]
+
+# --- D. BLOG POSTS ESPAÑA ---
+RewriteRule ^es/blog/ia-y-procesamiento-de-tokens$             es/lang_es/Blog/07-09-25.html [NC,L]
+RewriteRule ^es/blog/inteligencia-artificial-tokens$           es/lang_es/Blog/06-09-25.html [NC,L]
+RewriteRule ^es/blog/transformacion-digital-y-automatizacion$  es/lang_es/Blog/05-09-25.html [NC,L]
+RewriteRule ^es/blog/servicios-compartidos-finanzas$           es/lang_es/Blog/04-09-25.html [NC,L]
+RewriteRule ^es/blog/experiencia-cliente-omnicanal$            es/lang_es/Blog/03-09-25.html [NC,L]
+
+RewriteRule ^es/en/blog/ai-and-token-processing$               es/lang_en/Blog/07-09-25.html [NC,L]
+RewriteRule ^es/en/blog/artificial-intelligence-tokens$        es/lang_en/Blog/06-09-25.html [NC,L]
+RewriteRule ^es/en/blog/digital-transformation-and-automation$ es/lang_en/Blog/05-09-25.html [NC,L]
+RewriteRule ^es/en/blog/shared-services-finance$               es/lang_en/Blog/04-09-25.html [NC,L]
+RewriteRule ^es/en/blog/customer-experience-omnichannel$       es/lang_en/Blog/03-09-25.html [NC,L]
+
+# --- E. LANDING PAGES Y REGLA MAESTRA ESPAÑA ---
+RewriteRule ^es/automatizacion-bot$   es/automate-bot.html [NC,L]
+RewriteRule ^es/gestion-calidad$      es/encuesta-calidad.html [NC,L]
+RewriteRule ^es/bpo-finanzas$         es/finance.html [NC,L]
+RewriteRule ^es/business-italia$      es/Italy.html [NC,L]
+RewriteRule ^es/it-outsourcing$       es/outsourcing-it.html [NC,L]
+
+# REGLA MAESTRA PARA .HTML EN ESPAÑA
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/es/$1.html -f
+RewriteRule ^es/([^\.]+)$ es/$1.html [NC,L]
+
+# --- F. TÚNEL DE BÚSQUEDA ESPAÑA (Fallback Final) ---
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/ar/$1 -f [OR]
+RewriteCond %{DOCUMENT_ROOT}/ar/$1 -d
+RewriteRule ^es/(.*)$ ar/$1 [L]
+
+# ======================================================================
+# SECCIÓN 3 ARGENTINA (Raíz / Predeterminado) - OPTIMIZADA
+# ======================================================================
+
+# Si la petición es para España, terminamos aquí
+RewriteRule ^es/ - [L]
+
+# --- A. REDIRECCIONES 301 ARGENTINA (SEO - De URL vieja a Amigable) ---
+# Usamos THE_REQUEST para detectar si el usuario escribió la URL física en el navegador.
+# Esto redirige automáticamente a la versión limpia sin crear bucles.
+
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/bpt\.html [NC]
+RewriteRule ^ /transformacion-digital [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/aboutus\.html [NC]
+RewriteRule ^ /sobre-nosotros [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/contact_center\.html [NC]
+RewriteRule ^ /contact-center [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/Industries\.html [NC]
+RewriteRule ^ /industrias [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/IT\&Infrastructure\.html [NC]
+RewriteRule ^ /outsourcing-it [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/clm\.html [NC]
+RewriteRule ^ /clm [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/artificial_intelligence\.html [NC]
+RewriteRule ^ /ia-bot [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/blog\.html [NC]
+RewriteRule ^ /blog [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/bpo\.html [NC]
+RewriteRule ^ /bpo [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/Search/Search\.html [NC]
+RewriteRule ^ /buscar [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/Search/Search01\.html [NC]
+RewriteRule ^ /resultados [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/Search/Search02\.html [NC]
+RewriteRule ^ /busqueda-refinada [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/Search/Search03\.html [NC]
+RewriteRule ^ /busqueda-avanzada [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/compliance\.html [NC]
+RewriteRule ^ /compliance [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/contact\.html [NC]
+RewriteRule ^ /contacto [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/talents\.html [NC]
+RewriteRule ^ /talentos [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/privacy\.html [NC]
+RewriteRule ^ /privacidad [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/Supply-Chain\.html [NC]
+RewriteRule ^ /cadena-de-suministro [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/ourteam\.html [NC]
+RewriteRule ^ /automatizacion-de-procesos [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/cookies\.html [NC]
+RewriteRule ^ /cookies [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/thank\.html [NC]
+RewriteRule ^ /gracias [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/finance\.html [NC]
+RewriteRule ^ /finanzas [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/Human_Resources\.html [NC]
+RewriteRule ^ /recursos-humanos [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/index\.html [NC]
+RewriteRule ^ /en [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/aboutus\.html [NC]
+RewriteRule ^ /en/about-us [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/contact\.html [NC]
+RewriteRule ^ /en/contact [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/Industries\.html [NC]
+RewriteRule ^ /en/industries [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/bpo\.html [NC]
+RewriteRule ^ /en/bpo [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/IT\&Infrastructure\.html [NC]
+RewriteRule ^ /en/it-outsourcing [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/finance\.html [NC]
+RewriteRule ^ /en/finance [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/contact_center\.html [NC]
+RewriteRule ^ /en/contact-center [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/Supply-Chain\.html [NC]
+RewriteRule ^ /en/supply-chain [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/Human_Resources\.html [NC]
+RewriteRule ^ /en/human-resources [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/bpt\.html [NC]
+RewriteRule ^ /en/bpt [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/artificial_intelligence\.html [NC]
+RewriteRule ^ /en/ai-bot [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/ourteam\.html [NC]
+RewriteRule ^ /en/workflow-automation [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/clm\.html [NC]
+RewriteRule ^ /en/clm [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/compliance\.html [NC]
+RewriteRule ^ /en/compliance [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/talents\.html [NC]
+RewriteRule ^ /en/talents [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/blog\.html [NC]
+RewriteRule ^ /en/blog [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/privacy\.html [NC]
+RewriteRule ^ /en/privacy [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/cookies\.html [NC]
+RewriteRule ^ /en/cookies [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/thank\.html [NC]
+RewriteRule ^ /en/thank-you [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/Search/Search\.html [NC]
+RewriteRule ^ /en/search [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/Search/Search01\.html [NC]
+RewriteRule ^ /en/results [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/Search/Search02\.html [NC]
+RewriteRule ^ /en/refined-search [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/Search/Search03\.html [NC]
+RewriteRule ^ /en/advanced-search [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/Blog/07-09-25\.html [NC]
+RewriteRule ^ /blog/ia-y-procesamiento-de-tokens [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/Blog/06-09-25\.html [NC]
+RewriteRule ^ /blog/inteligencia-artificial-tokens [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/Blog/05-09-25\.html [NC]
+RewriteRule ^ /blog/transformacion-digital-y-automatizacion [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/Blog/04-09-25\.html [NC]
+RewriteRule ^ /blog/servicios-compartidos-finanzas [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_es/Blog/03-09-25\.html [NC]
+RewriteRule ^ /blog/experiencia-cliente-omnicanal [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/Blog/07-09-25\.html [NC]
+RewriteRule ^ /en/blog/ai-and-token-processing [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/Blog/06-09-25\.html [NC]
+RewriteRule ^ /en/blog/artificial-intelligence-tokens [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/Blog/05-09-25\.html [NC]
+RewriteRule ^ /en/blog/digital-transformation-and-automation [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/Blog/04-09-25\.html [NC]
+RewriteRule ^ /en/blog/shared-services-finance [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?lang_en/Blog/03-09-25\.html [NC]
+RewriteRule ^ /en/blog/customer-experience-omnichannel [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?automate-bot\.html [NC]
+RewriteRule ^ /automatizacion-bot [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?encuesta-calidad\.html [NC]
+RewriteRule ^ /gestion-calidad [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?finance\.html [NC]
+RewriteRule ^ /bpo-finanzas [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?Italy\.html [NC]
+RewriteRule ^ /business-italia [R=301,L]
+RewriteCond %{THE_REQUEST} \ /(ar/)?outsourcing-it\.html [NC]
+RewriteRule ^ /it-outsourcing [R=301,L]
+
+# --- B. FRIENDLY URLS ARGENTINA (Español) ---
+# El (ar/)? permite que la regla funcione incluso si la Sección 1 ya inyectó el prefijo
+RewriteRule ^(ar/)?transformacion-digital$      ar/lang_es/bpt.html [NC,L]
+RewriteRule ^(ar/)?sobre-nosotros$               ar/lang_es/aboutus.html [NC,L]
+RewriteRule ^(ar/)?contact-center$               ar/lang_es/contact_center.html [NC,L]
+RewriteRule ^(ar/)?industrias$                   ar/lang_es/Industries.html [NC,L]
+RewriteRule ^(ar/)?outsourcing-it$               ar/lang_es/IT&Infrastructure.html [NC,L]
+RewriteRule ^(ar/)?it-infrastructure$            ar/lang_es/IT&Infrastructure.html [NC,L]
+RewriteRule ^(ar/)?clm$                          ar/lang_es/clm.html [NC,L]
+RewriteRule ^(ar/)?ia-bot$                       ar/lang_es/artificial_intelligence.html [NC,L]
+RewriteRule ^(ar/)?blog$                         ar/lang_es/blog.html [NC,L]
+RewriteRule ^(ar/)?bpo$                          ar/lang_es/bpo.html [NC,L]
+RewriteRule ^(ar/)?buscar$                       ar/lang_es/Search/Search.html [NC,L]
+RewriteRule ^(ar/)?resultados$                   ar/lang_es/Search/Search01.html [NC,L]
+RewriteRule ^(ar/)?busqueda-refinada$            ar/lang_es/Search/Search02.html [NC,L]
+RewriteRule ^(ar/)?busqueda-avanzada$           ar/lang_es/Search/Search03.html [NC,L]
+RewriteRule ^(ar/)?compliance$                   ar/lang_es/compliance.html [NC,L]
+RewriteRule ^(ar/)?contacto$                     ar/lang_es/contact.html [NC,L]
+RewriteRule ^(ar/)?talentos$                     ar/lang_es/talents.html [NC,L]
+RewriteRule ^(ar/)?privacidad$                   ar/lang_es/privacy.html [NC,L]
+RewriteRule ^(ar/)?cadena-de-suministro$         ar/lang_es/Supply-Chain.html [NC,L]
+RewriteRule ^(ar/)?automatizacion-de-procesos$   ar/lang_es/ourteam.html [NC,L]
+RewriteRule ^(ar/)?cookies$                      ar/lang_es/cookies.html [NC,L]
+RewriteRule ^(ar/)?gracias$                      ar/lang_es/thank.html [NC,L]
+RewriteRule ^(ar/)?finanzas$                     ar/lang_es/finance.html [NC,L]
+RewriteRule ^(ar/)?recursos-humanos$             ar/lang_es/Human_Resources.html [NC,L]
+
+# --- C. FRIENDLY URLS ARGENTINA (Inglés) ---
+RewriteRule ^(ar/)?en/?$                         ar/lang_en/index.html [NC,L]
+RewriteRule ^(ar/)?en/index$                     ar/lang_en/index.html [NC,L]
+RewriteRule ^(ar/)?en/about-us$                  ar/lang_en/aboutus.html [NC,L]
+RewriteRule ^(ar/)?en/contact$                   ar/lang_en/contact.html [NC,L]
+RewriteRule ^(ar/)?en/industries$                ar/lang_en/Industries.html [NC,L]
+RewriteRule ^(ar/)?en/bpo$                        ar/lang_en/bpo.html [NC,L]
+RewriteRule ^(ar/)?en/it-outsourcing$            ar/lang_en/IT&Infrastructure.html [NC,L]
+RewriteRule ^(ar/)?en/it-infrastructure$         ar/lang_en/IT&Infrastructure.html [NC,L]
+RewriteRule ^(ar/)?en/finance$                   ar/lang_en/finance.html [NC,L]
+RewriteRule ^(ar/)?en/contact-center$            ar/lang_en/contact_center.html [NC,L]
+RewriteRule ^(ar/)?en/supply-chain$              ar/lang_en/Supply-Chain.html [NC,L]
+RewriteRule ^(ar/)?en/human-resources$           ar/lang_en/Human_Resources.html [NC,L]
+RewriteRule ^(ar/)?en/digital-transformation$    ar/lang_en/bpt.html [NC,L]
+RewriteRule ^(ar/)?en/bpt$                        ar/lang_en/bpt.html [NC,L]
+RewriteRule ^(ar/)?en/ai-bot$                    ar/lang_en/artificial_intelligence.html [NC,L]
+RewriteRule ^(ar/)?en/workflow-automation$       ar/lang_en/ourteam.html [NC,L]
+RewriteRule ^(ar/)?en/clm$                       ar/lang_en/clm.html [NC,L]
+RewriteRule ^(ar/)?en/compliance$                ar/lang_en/compliance.html [NC,L]
+RewriteRule ^(ar/)?en/talents$                   ar/lang_en/talents.html [NC,L]
+RewriteRule ^(ar/)?en/blog$                      ar/lang_en/blog.html [NC,L]
+RewriteRule ^(ar/)?en/privacy$                   ar/lang_en/privacy.html [NC,L]
+RewriteRule ^(ar/)?en/cookies$                   ar/lang_en/cookies.html [NC,L]
+RewriteRule ^(ar/)?en/thank-you$                 ar/lang_en/thank.html [NC,L]
+RewriteRule ^(ar/)?en/search$                    ar/lang_en/Search/Search.html [NC,L]
+RewriteRule ^(ar/)?en/results$                   ar/lang_en/Search/Search01.html [NC,L]
+RewriteRule ^(ar/)?en/refined-search$            ar/lang_en/Search/Search02.html [NC,L]
+RewriteRule ^(ar/)?en/advanced-search$           ar/lang_en/Search/Search03.html [NC,L]
+
+# --- D. BLOG POSTS ARGENTINA ---
+RewriteRule ^(ar/)?blog/ia-y-procesamiento-de-tokens$             ar/lang_es/Blog/07-09-25.html [NC,L]
+RewriteRule ^(ar/)?blog/inteligencia-artificial-tokens$           ar/lang_es/Blog/06-09-25.html [NC,L]
+RewriteRule ^(ar/)?blog/transformacion-digital-y-automatizacion$  ar/lang_es/Blog/05-09-25.html [NC,L]
+RewriteRule ^(ar/)?blog/servicios-compartidos-finanzas$           ar/lang_es/Blog/04-09-25.html [NC,L]
+RewriteRule ^(ar/)?blog/experiencia-cliente-omnicanal$            ar/lang_es/Blog/03-09-25.html [NC,L]
+
+RewriteRule ^(ar/)?en/blog/ai-and-token-processing$               ar/lang_en/Blog/07-09-25.html [NC,L]
+RewriteRule ^(ar/)?en/blog/artificial-intelligence-tokens$        ar/lang_en/Blog/06-09-25.html [NC,L]
+RewriteRule ^(ar/)?en/blog/digital-transformation-and-automation$ ar/lang_en/Blog/05-09-25.html [NC,L]
+RewriteRule ^(ar/)?en/blog/shared-services-finance$               ar/lang_en/Blog/04-09-25.html [NC,L]
+RewriteRule ^(ar/)?en/blog/customer-experience-omnichannel$       ar/lang_en/Blog/03-09-25.html [NC,L]
+
+# --- E. LANDING PAGES Y REGLA MAESTRA ---
+RewriteRule ^(ar/)?automatizacion-bot$   ar/automate-bot.html [NC,L]
+RewriteRule ^(ar/)?gestion-calidad$      ar/encuesta-calidad.html [NC,L]
+RewriteRule ^(ar/)?bpo-finanzas$         ar/finance.html [NC,L]
+RewriteRule ^(ar/)?business-italia$      ar/Italy.html [NC,L]
+RewriteRule ^(ar/)?it-outsourcing$       ar/outsourcing-it.html [NC,L]
+
+# REGLA MAESTRA PARA .HTML EN ARGENTINA
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/ar/$1.html -f
+RewriteRule ^([^\.]+)$ ar/$1.html [NC,L]
+
+# --- F. TÚNEL DE BÚSQUEDA ARGENTINA (Fallback Final) ---
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/ar/$1 -f [OR]
+RewriteCond %{DOCUMENT_ROOT}/ar/$1 -d
+RewriteRule ^(.*)$ ar/$1 [L]
